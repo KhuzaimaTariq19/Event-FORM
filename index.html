@@ -8,8 +8,11 @@
     <title>Event Form</title>
 </head>
 
-<body bgcolor="f5f5f5" >
-    <h1 style="color:teal;" align="center" >Event Registration Form</h1>
+<body>
+    <div class="container">
+        <header>
+            <h1>Event Registration Form</h1>
+        </header>
     <h2 Style="color: teal; text-align: left; padding-left: 20px;">About This Event
     </h2>
     <table padding-left="25px" cellspacing="0" cellpadding="5" border="1" WIDTH="80%" HEIGHT="30" paddind-left="25px">
@@ -77,25 +80,25 @@
                 <input type="text" size="50" border="2">
             </td>
             <td widht="20%" >
-                <label> Date of Birth</label>
+                <label> Date of Birth:</label>
                 <input type="date" size="30">
             </td>
           </tr>
 
           <tr>
             <td>
-                <label>Gender</label><br></br>
+                <label>Gender:</label><br></br>
                 <input type="radio" name="gender" size="20"> Male<br>
                 <input type="radio" name="gender" size="20"> Female                 
             </td>
 
             <td>
-                <label> Phone Number </label><br></br>
+                <label> Phone Number: </label><br></br>
                 <input type="tel" size="30">
             </td>
 
             <td>
-                <label> Email</label><br></br>
+                <label> Email:</label><br></br>
                  <input type="email" size="
                  30">
             </td>
@@ -142,12 +145,12 @@
 <table cellspacing="5" cellpadiing="10">
             <tr>
                 <td width=30%>
-                <lable for="ok" >Signature</lable><br></br>
+                <lable for="ok" >Signature:</lable><br></br>
                 <input type="text" size="40" height="20" id="ok" required>
                 </td>
 
                 <td width="30%">
-                    <label>Date Signed</label><br></br>
+                    <label>Date Signed:</label><br></br>
                     <input type="date">
                  </td>
             </tr>
@@ -158,11 +161,12 @@
         <input type="checkbox" size="30"> yes, I understand.
 
 
-        <br></br>
+       
 
-        <input type="submit" value="Register" size="30" >
 
    </form>
+
+   <button type="submit" >Submit</button>
 
    
 
